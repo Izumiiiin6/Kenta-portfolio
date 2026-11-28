@@ -13,12 +13,13 @@ https://connect-field-57utzhads-izumiiiin6.vercel.app/
 
 ---
 
-##  使用技術 (Tech Stack)
+## 使用技術
 * **Frontend**: HTML5, CSS3, JavaScript (ES6+)
 * **Styling**: Flexbox / Grid, CSS Variables
 * **Data Persistence**: LocalStorage (ブラウザ内保存)
 * **Deployment**: GitHub Pages
-* **Tools**: Visual Studio Code, Git / GitHub
+* **Tools**: Visual Studio Code, Git / GitHub, Chrome DevTools（デバッグ・レイアウト確認）
+* **CI/CD**: GitHub Actions（自動テスト・デプロイ管理）
 
 ---
 
