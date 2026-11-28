@@ -10,20 +10,10 @@ https://connect-field-57utzhads-izumiiiin6.vercel.app/
 <br>
 
 ![アプリ画像](https://github.com/Izumiiiin6/Kenta-portfolio/blob/abd40bf9ac73ba9a4e0fd68824c5a69596dedc74/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202026-11-14%203.47.49.png?raw=true)
-## スクリーンショット
-| スレッド一覧画面 | 投稿作成画面 |
-| :---: | :---: |
-| ![Thread List](./assets/images/thread-list.png) | ![Post Create](./assets/images/post-create.png) |
 
 ---
 
-##  デモ
-実際にブラウザで操作していただけます：
- [デモサイトはこちら](https://your-username.github.io/repository-name/)
-
----
-
-## 🛠️ 使用技術 (Tech Stack)
+##  使用技術 (Tech Stack)
 * **Frontend**: HTML5, CSS3, JavaScript (ES6+)
 * **Styling**: Flexbox / Grid, CSS Variables
 * **Data Persistence**: LocalStorage (ブラウザ内保存)
@@ -36,8 +26,8 @@ https://connect-field-57utzhads-izumiiiin6.vercel.app/
 
 本アプリケーションの設計図（ワイヤーフレームおよびER図）は、以下の `docs/` フォルダ内に格納しています。
 
-* 📁 **`docs/wireframe.png`**: 画面遷移およびレイアウト構成を表すワイヤーフレーム
-* 📁 **`docs/er-diagram.png`**: データベースのテーブル構造およびリレーションを表すER図
+*  **`docs/wireframe.png`**: 画面遷移およびレイアウト構成を表すワイヤーフレーム
+*  **`docs/er-diagram.png`**: データベースのテーブル構造およびリレーションを表すER図
 
 ---
 
