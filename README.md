@@ -1,4 +1,4 @@
-# 🏢 ConnectField (社内・現場向けスレッド掲示板)
+# ConnectField (社内・現場向けスレッド掲示板)
 
 [![GitHub Pages Deployment](https://img.shields.io/badge/status-active-success.svg)](https://your-username.github.io/repository-name/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -10,16 +10,16 @@ https://connect-field-57utzhads-izumiiiin6.vercel.app/
 <br>
 
 ![アプリ画像](https://github.com/Izumiiiin6/Kenta-portfolio/blob/abd40bf9ac73ba9a4e0fd68824c5a69596dedc74/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202026-11-14%203.47.49.png?raw=true)
-## 🖼️ スクリーンショット
+## スクリーンショット
 | スレッド一覧画面 | 投稿作成画面 |
 | :---: | :---: |
 | ![Thread List](./assets/images/thread-list.png) | ![Post Create](./assets/images/post-create.png) |
 
 ---
 
-## 🔗 デモ
+##  デモ
 実際にブラウザで操作していただけます：
-👉 [デモサイトはこちら](https://your-username.github.io/repository-name/)
+ [デモサイトはこちら](https://your-username.github.io/repository-name/)
 
 ---
 
@@ -32,7 +32,7 @@ https://connect-field-57utzhads-izumiiiin6.vercel.app/
 
 ---
 
-## 📋 設計ドキュメント (Design Documents)
+## 設計ドキュメント (Design Documents)
 
 本アプリケーションの設計図（ワイヤーフレームおよびER図）は、以下の `docs/` フォルダ内に格納しています。
 
@@ -41,7 +41,7 @@ https://connect-field-57utzhads-izumiiiin6.vercel.app/
 
 ---
 
-## ✨ 主な機能 (Features)
+##  主な機能 (Features)
 * **スレッド投稿・削除機能**
   * タイトル、本文、画像（任意）を入力して新しいスレッドを作成できます。
 * **いいね・コメント（返信）機能**
@@ -55,7 +55,7 @@ https://connect-field-57utzhads-izumiiiin6.vercel.app/
 
 ---
 
-## 💡 こだわったポイント・工夫した点 (Highlights)
+##  こだわったポイント・工夫した点 (Highlights)
 1. **現場目線に立った使いやすいUI/UX**
    * スマートフォンやタブレットなど、現場の移動中や作業の合間でも直感的にタップ・閲覧しやすいよう、レスポンシブデザインを徹底しました。
 2. **スレッドと返信のデータ構造（リレーション）の意識**
@@ -65,7 +65,7 @@ https://connect-field-57utzhads-izumiiiin6.vercel.app/
 
 ---
 
-## 📂 ディレクトリ構成 (Directory Structure)
+## ディレクトリ構成 (Directory Structure)
 ```text
 repository-name/
 ├── index.html          # トップ画面（全投稿一覧・検索）
