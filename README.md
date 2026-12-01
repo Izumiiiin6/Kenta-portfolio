@@ -60,7 +60,7 @@ https://connect-field-57utzhads-izumiiiin6.vercel.app/
 
 ## GitHub Actions 実行結果
 * **用途**: 自動テスト・デプロイ管理
-* **実行結果**: [ GitHub Actions を見る](https://github.com/【ユーザー名】/【リポジトリ名】/actions)
+* **実行結果**: [ GitHub Actions を見る](https://github.com/Izumiiiin6/Kenta-portfolio/actions)
 
 ---
 
