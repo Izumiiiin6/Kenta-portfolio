@@ -69,18 +69,4 @@ https://connect-field-57utzhads-izumiiiin6.vercel.app/
 
 ---
 
-## ディレクトリ構成 (Directory Structure)
-```text
-repository-name/
-├── index.html          # トップ画面（全投稿一覧・検索）
-├── create.html         # 投稿作成画面
-├── profile.html        # プロフィール編集画面
-├── notifications.html  # 通知一覧画面
-├── style.css           # 共通スタイルシート
-├── script.js           # アプリケーションのロジック・DOM操作
-├── docs/               # 設計ドキュメント格納フォルダ
-│   ├── wireframe.png   # ワイヤーフレーム画像
-│   └── er-diagram.png  # ER図画像
-├── assets/
-│   └── images/         # アプリ画面のスクリーンショット画像
-└── README.md
+
