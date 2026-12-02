@@ -23,6 +23,11 @@ https://connect-field-57utzhads-izumiiiin6.vercel.app/
 
 ---
 
+## 設計ドキュメント
+[要件定義・基本設計・詳細設計の一覧_Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1i7DOnJ9CFhkBPoWcVtjXXY7sPhLzKb-uCwrG_HVcuJI/edit?gid=74722085#gid=74722085)
+
+---
+
 ## 設計ドキュメント (Design Documents)
 
 本アプリケーションの設計図（ワイヤーフレームおよびER図）は、以下の `docs/` フォルダ内に格納しています。
