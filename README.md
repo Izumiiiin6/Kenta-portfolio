@@ -27,7 +27,7 @@ https://connect-field-57utzhads-izumiiiin6.vercel.app/
 
 本アプリケーションの設計図（ワイヤーフレームおよびER図）は、以下の `docs/` フォルダ内に格納しています。
 
-*  **`docs/wireframe.png`**: 画面遷移およびレイアウト構成を表すワイヤーフレーム
+*  **`image0.jpeg`**: 画面遷移およびレイアウト構成を表すワイヤーフレーム
 *  **`docs/er-diagram.png`**: データベースのテーブル構造およびリレーションを表すER図
 
 ---
